@@ -1,0 +1,46 @@
+# Build output and tool state
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.build/
+.buildlog/
+.dart_tool/
+.flutter-plugins-dependencies
+.history
+.pub-cache/
+.pub/
+.svn/
+.swiftpm/
+/build/
+/coverage/
+app.*.map.json
+app.*.symbols
+migrate_working_dir/
+**/doc/api/
+**/ios/Flutter/.last_build_id
+
+# IDE
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# Android build output
+/android/app/debug
+/android/app/profile
+/android/app/release
+
+# Secrets: never commit these
+*.jks
+*.keystore
+*.p12
+*.pem
+.env
+.env.*
+config/*.json
+!config/app.example.json
+key.properties
+mylocaldir/
+service-account*.json

@@ -1,0 +1,54 @@
+name: coffeeapp
+description: "Coffee House: choose a coffee, make it at home and keep an eye on your caffeine."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.14.0
+  flutter: '>=3.50.0'
+
+dependencies:
+  bloc_concurrency: ^0.3.2
+  connectivity_plus: ^7.3.2
+  cryptography: ^2.9.0
+  dio: ^5.11.1
+  equatable: ^3.0.0
+  flutter:
+    sdk: flutter
+  flutter_bloc: ^9.1.4
+  material_ui: ^1.14.0
+  shared_preferences: ^2.5.6
+  sqflite: ^2.4.8
+  sqflite_common_ffi_web: ^1.3.2
+  url_launcher: ^6.3.3
+
+dev_dependencies:
+  bloc_test: ^10.0.2
+  flutter_lints: ^6.0.0
+  flutter_test:
+    sdk: flutter
+  integration_test:
+    sdk: flutter
+  mocktail: ^1.0.5
+  shared_preferences_platform_interface: ^2.4.1
+  sqflite_common_ffi: ^2.4.8
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+    - assets/images/house/
+    - assets/images/starbucks/
+    - assets/images/costa/
+    - assets/images/nescafe/
+    - assets/images/peets/
+    - assets/images/dunkin/
+    - assets/legal/
+  fonts:
+    - family: DancingScript
+      fonts:
+        - asset: assets/fonts/DancingScript.ttf
+    - family: PlayfairDisplay
+      fonts:
+        - asset: assets/fonts/PlayfairDisplay.ttf
