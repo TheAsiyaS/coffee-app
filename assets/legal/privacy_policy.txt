@@ -1,0 +1,21 @@
+Coffee House privacy policy
+
+Last updated: 27 December 2026
+
+What the app stores
+The app keeps your username, a scrambled form of your password (a salted hash), your cart, demo orders, favourites, ratings and caffeine diary. All of this stays on your device. We have no server that receives it, and we cannot see it.
+
+The coffee finder
+When AI is turned on, the text you type, the hour of the day and today's caffeine total from your diary are sent through our server to Google Gemini to choose coffees. Your username is not sent, and we do not store the request. On Google's free plan, Google can use this text to improve its products, so do not type personal details. When AI is off or cannot be reached, the choice is made on your device.
+
+Coffee in shops
+Product information comes from Open Food Facts. It receives the brand you choose and your device's internet address, as any website does.
+
+What we do not do
+The app has no adverts and no tracking. We do not sell your data. Orders are a demo, so the app never asks for payment details.
+
+Deleting your data
+Open Account and tap Delete account. This removes your account and everything saved with it from your device straight away. Removing the app does the same on Android and iOS.
+
+Children
+The app is not meant for children under 13.
